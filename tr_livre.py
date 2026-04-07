@@ -1,0 +1,35 @@
+import pyautogui as py
+import time as t
+
+t.sleep(0.5)
+py.press("winleft")
+t.sleep(0.5)
+py.write("chrome")
+t.sleep(1.0)
+py.press("enter")
+t.sleep(3.0)
+py.hotkey('ctrl', 'shift','n')
+t.sleep(4.0)
+py.write("https://www.youtube.com/",interval=0.07)
+t.sleep(3.0)
+py.press("enter")
+t.sleep(5.0)
+py.click(541,177)
+t.sleep(6.0)
+py.write("1 hora de louvor morada")
+t.sleep(5.0)
+py.press('enter')
+t.sleep(5.0)
+py.click(520,884)
+py.sleep(20.0)
+py.click(1141,763)
+t.sleep(600.0)
+py.hotkey('alt','F4')
+t.sleep(5.0)
+py.hotkey('alt','F4')
+t.sleep(5.0)
+py.alert('Fim do script')
+t.sleep(5.0)
+
+
+
